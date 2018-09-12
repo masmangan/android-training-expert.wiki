@@ -1,0 +1,1 @@
+Início do estudo da aplicação.
